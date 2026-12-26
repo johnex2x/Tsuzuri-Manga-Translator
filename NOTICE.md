@@ -8,7 +8,7 @@ Tsuzuri 的發行包不含這些模型。第一次啟動時，程式會列出每
 
 | 模型 | 用途 | 來源 | 授權 |
 | --- | --- | --- | --- |
-| encoder_model.onnx、decoder_model.onnx | 日文文字辨識（Manga OCR） | [mayocream/manga-ocr-onnx](https://huggingface.co/mayocream/manga-ocr-onnx)，由 [kha-white/manga-ocr-base](https://huggingface.co/kha-white/manga-ocr-base) 轉換 | Apache-2.0；訓練資料為 Manga109-s，使用前請自行查看該資料集的條款 |
+| charspot-base.onnx | 日文文字辨識（CharSpot v2） | [muscgab/manga-ocr-charspot-v2-base](https://huggingface.co/muscgab/manga-ocr-charspot-v2-base)（原檔名 `model.onnx`） | Apache-2.0；依發布頁，訓練資料含 [animetext-ocr](https://huggingface.co/datasets/JustANormalTinkerer/animetext-ocr)（CC BY-NC-SA 4.0，僅限非商業）與作者的私人漫畫，使用前請自行查看 |
 | rfdetr-seg-2xlarge.onnx | 偵測對話框與版面 | [DevilishDaoSaint/koharu-layout-rfdetr](https://huggingface.co/DevilishDaoSaint/koharu-layout-rfdetr) | 依來源頁面：Manga109 學術條款，僅限非商業使用 |
 | lama.onnx | 清除原文（修圖） | [ogkalu/lama-manga-onnx-dynamic](https://huggingface.co/ogkalu/lama-manga-onnx-dynamic) | Apache-2.0 |
 | PP-OCRv6_det_small.onnx、PP-OCRv6_rec_small.onnx | 文字位置偵測、多語文字辨識 | [RapidAI/RapidOCR](https://www.modelscope.cn/models/RapidAI/RapidOCR) | 見來源頁面 |
@@ -16,11 +16,14 @@ Tsuzuri 的發行包不含這些模型。第一次啟動時，程式會列出每
 
 每個檔案的下載網址、大小與 SHA256，列在發行包的 `models\manifest.tsv` 與 `models\download-manifest.tsv`。
 
+較早的版本下載的是 encoder_model.onnx 與 decoder_model.onnx（Manga OCR，來自 [mayocream/manga-ocr-onnx](https://huggingface.co/mayocream/manga-ocr-onnx)，由 [kha-white/manga-ocr-base](https://huggingface.co/kha-white/manga-ocr-base) 轉換，Apache-2.0，訓練資料為 Manga109-s）。電腦上已有這兩個檔案時，在下載 CharSpot 之前仍會使用它們。
+
 ## 隨附的字典檔
 
 | 檔案 | 來源 | 授權 |
 | --- | --- | --- |
 | `models\manga-ocr-vocab.txt` | [cl-tohoku/bert-base-japanese-char-v2](https://huggingface.co/cl-tohoku/bert-base-japanese-char-v2)，Tohoku NLP Group（東北大學） | CC BY-SA（模型卡內文標示 3.0，頁首標示 4.0）。本檔案依模型卡的條款散布，並標示出處：cl-tohoku/bert-base-japanese-char-v2，Tohoku NLP Group |
+| `models\charspot-vocab.json` | [muscgab/manga-ocr-charspot-v2-base](https://huggingface.co/muscgab/manga-ocr-charspot-v2-base) | Apache-2.0 |
 | `models\ppocr_keys_v1.txt`、`korean_dict.txt`、`th_dict.txt`、`cyrillic_dict.txt`、`rapidocr_keys.json` | [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR)、[RapidOCR](https://github.com/RapidAI/RapidOCR) | Apache-2.0 |
 
 ## 內嵌在 Tsuzuri.exe 的字型

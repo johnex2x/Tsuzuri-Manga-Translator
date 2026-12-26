@@ -476,7 +476,7 @@ No production dependencies.
 | delayed-stream | 1.0.0 | MIT |
 | detect-libc | 2.1.2 | Apache-2.0 |
 | dijkstrajs | 1.0.3 | MIT |
-| drizzle-orm | 0.36.4 | Apache-2.0 |
+| drizzle-orm | 0.45.4 | Apache-2.0 |
 | dunder-proto | 1.0.1 | MIT |
 | emoji-regex | 8.0.0 | MIT |
 | end-of-stream | 1.4.5 | MIT |
@@ -528,7 +528,7 @@ No production dependencies.
 | p-queue | 8.1.1 | MIT |
 | p-timeout | 6.1.4 | MIT |
 | p-try | 2.2.0 | MIT |
-| papaparse | 5.6.0 | MIT |
+| papaparse | 5.7.2 | MIT |
 | path-exists | 4.0.0 | MIT |
 | pngjs | 5.0.0 | MIT |
 | prebuild-install | 7.1.3 | MIT |
@@ -539,7 +539,7 @@ No production dependencies.
 | require-directory | 2.1.1 | MIT |
 | require-main-filename | 2.0.0 | ISC |
 | safe-buffer | 5.2.1 | MIT |
-| semver | 7.8.5 | ISC |
+| semver | 7.8.6 | ISC |
 | set-blocking | 2.0.0 | ISC |
 | simple-concat | 1.0.1 | MIT |
 | simple-get | 4.0.1 | MIT |
@@ -565,7 +565,7 @@ No production dependencies.
 | y18n | 4.0.3 | ISC |
 | yargs | 15.4.1 | MIT |
 | yargs-parser | 18.1.3 | ISC |
-| zod | 3.25.76 | MIT |
+| zod | 4.6.7 | MIT |
 
 ## npm: extensions/xianscan-importer
 
